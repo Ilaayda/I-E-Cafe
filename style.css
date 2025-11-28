@@ -1,0 +1,174 @@
+body{
+    background-color: #decbba;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    margin: 0;
+    background-image: url("images/cafe.jpg");
+    background-repeat: no-repeat; /* Tekrar etmesin */
+    background-size: cover; /* Ekranı tamamen kapla */
+    background-position: center;/* Ortala */
+
+}
+main{
+    background-color: rgb(211, 190, 163, 0.8);
+    width: 90%;
+    max-width: 700px;
+    min-height: 100vh;
+    padding: 20px;
+    border-radius:50px ;
+    margin: 70px 0px 70px 0px;
+    
+}
+.Menu-item:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px #977150;
+}
+main h1{
+    color:#39230f ;
+    text-align: center;
+    font-family: "Playfair Display", serif;
+}
+.Menu{
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    margin-top: 30px;
+}
+.Menu-item{
+    background-color:#ead7c5;
+    width: 95px;
+    height: 110px;
+    margin: 10px;
+    border-radius: 30px 30px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     padding: 2px 0px 10px 0px;
+}
+.Menu-item img{
+    width: 90px;
+    border-radius: 30px 30px 20px 20px;
+    margin: 0px 10px 5px 10px;
+    display: flex;
+    justify-content: center;
+    
+}
+.Menu-item a{
+    text-align: center;
+    font-size: 17px;
+    color: #333;
+    text-decoration: none;
+    
+    font-family:Georgia, 'Times New Roman', Times, serif
+    
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 sütun */
+    gap: 20px;
+    justify-items: center; /* Ortalar */
+    position: relative;
+    margin: 40px;
+    
+}
+
+.product {
+    color: #4b3326;
+    font-family: "Lora", serif;
+    grid-column: 1 / -1; /* grid’in tüm sütunlarını kapsar */
+    justify-self: center; /* yatayda ortalar */
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+.drinks-item{
+    background-color: #fdf1e6;
+    width: 120px;
+    height: 165px;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.drinks-item:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px #977150;
+}
+
+.drinks-item img{
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: -10px;
+}
+
+.drinks-item h3{
+    font-family: 'Georgia', serif;
+    font-size: 15px;
+    margin-bottom: -15px;
+    color: #6b4c3b;
+}
+
+.drinks-item .price{
+    font-weight: bold;
+    color: #c27c5e;
+    font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 1024px){
+    .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin: 30px auto;
+    }
+}
+
+@media (max-width: 768px){
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        margin: 20px auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin: 10px auto;
+    }
+
+    .Menu {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    main h1 {
+        font-size: 1.8em;
+    }
+
+    .Menu-item {
+        width: 70px;
+        height: 90px;
+        padding: 5px 0;
+    }
+
+    .Menu-item img {
+        width: 60px;
+    }
+
+    .Menu-item a {
+        font-size: 14px;
+    }
+
+    .drinks-item h3 {
+        font-size: 14px;
+    }
+
+    .drinks-item .price {
+        font-size: 16px;
+    }
+}
