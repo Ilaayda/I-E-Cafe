@@ -135,7 +135,7 @@ main h1{
 
 @media (max-width: 480px) {
     .menu-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 2fr;
         gap: 10px;
         margin: 10px auto;
     }
